@@ -1,0 +1,3 @@
+SW1>show cdp neighbors
+R1 Eth 0/1 122 R S I 2811 Eth 0/0
+R2 Eth 0/2 143 R S I 2811 Eth 0/0
